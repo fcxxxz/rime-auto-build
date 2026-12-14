@@ -1,96 +1,96 @@
 {
   "weasels": {
+    "qing": {
+      "ref": "master",
+      "sha": "ba8942346775fb7a47611d3d3d6947f63a33498e",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/a810439322/weasel.git"
+    },
     "rime": {
       "ref": "master",
-      "sha": "78ca35b4d2bacd8066ac4379b8ba5b2182b5ada7",
-      "url": "https://github.com/rime/weasel.git",
-      "checked_at": "2026-12-14T04:16:45Z"
+      "sha": "fc26b97b35d44a3bc425119378e4297b37a280ed",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/rime/weasel.git"
     },
     "fxliang": {
       "ref": "pb",
       "sha": "5951c01c131b3ce98e0b8a42d0ee7c502d1745ad",
-      "url": "https://github.com/fxliang/weasel.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "qing": {
-      "ref": "master",
-      "sha": "ba8942346775fb7a47611d3d3d6947f63a33498e",
-      "url": "https://github.com/a810439322/weasel.git",
-      "checked_at": "2026-12-14T04:16:45Z"
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/fxliang/weasel.git"
     }
   },
   "datas": {
+    "tiger": {
+      "ref": "main",
+      "sha": "19b62a748fa9b678d97bf54454dc26a36ea3dbe3",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/a810439322/rime-tiger.git"
+    },
+    "moran-simp": {
+      "ref": "simp",
+      "sha": "b86fb9ad3392bc36d4a79208ed323c5c6e8bf382",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/rimeinn/rime-moran.git"
+    },
     "openfly": {
       "ref": "main",
       "sha": "f0982a96291c1d221753cf5a049778fd88ce45e2",
-      "url": "https://github.com/amorphobia/openfly.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "jdhe": {
-      "ref": "main",
-      "sha": "fc28005a801871c8ecebe36bf7c9607ebe8fe269",
-      "url": "https://github.com/rimeinn/rime-JDhe.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "crane": {
-      "ref": "main",
-      "sha": "71f3add6a39d58a8e8b35abc7ca9c998d766b274",
-      "url": "https://github.com/kchen0x/rime-crane.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "lutai": {
-      "ref": "dev",
-      "sha": "e4d5119871e7ea677014bf749fe4174bd300b30b",
-      "url": "https://github.com/Flauver/lutai.git",
-      "checked_at": "2026-12-14T04:16:45Z"
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/amorphobia/openfly.git"
     },
     "092wb": {
       "ref": "main",
       "sha": "0892bd40abf32d427bd3bf91763b65d29d5ec624",
-      "url": "https://github.com/092wb/092wb.git",
-      "checked_at": "2026-12-14T04:16:45Z"
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/092wb/092wb.git"
     },
-    "tiger": {
+    "crane": {
       "ref": "main",
-      "sha": "19b62a748fa9b678d97bf54454dc26a36ea3dbe3",
-      "url": "https://github.com/a810439322/rime-tiger.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "kagiroi": {
-      "ref": "main",
-      "sha": "2bf07dd681594dcc5f30cf218b80148f70f12e87",
-      "url": "https://github.com/rimeinn/rime-kagiroi.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "moran-trad": {
-      "ref": "trad",
-      "sha": "a50c99de2c67312cb518b3d31de20d5a43fc5051",
-      "url": "https://github.com/rimeinn/rime-moran.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "zrlong": {
-      "ref": "main",
-      "sha": "cc728ae25e88d0076bfdc0898d2bdc1a836cb7c2",
-      "url": "https://github.com/rimeinn/rime-zrlong.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "moran-simp": {
-      "ref": "simp",
-      "sha": "6493989bc2c8744db61e20c4ec0cce48d3339294",
-      "url": "https://github.com/rimeinn/rime-moran.git",
-      "checked_at": "2026-12-14T04:16:45Z"
-    },
-    "snow-pinyin": {
-      "ref": "main",
-      "sha": "ec256a5d0bcef3862f7badfd53707b6db0935e4d",
-      "url": "https://github.com/rimeinn/rime-snow-pinyin.git",
-      "checked_at": "2026-12-14T04:16:45Z"
+      "sha": "71f3add6a39d58a8e8b35abc7ca9c998d766b274",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/kchen0x/rime-crane.git"
     },
     "mungyeong": {
       "ref": "main",
       "sha": "00b85f1f186a6497bef0e2ca7e2e57f2bb9429b9",
-      "url": "https://github.com/rimeinn/rime-mungyeong.git",
-      "checked_at": "2026-12-14T04:16:45Z"
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/rimeinn/rime-mungyeong.git"
+    },
+    "jdhe": {
+      "ref": "main",
+      "sha": "fc28005a801871c8ecebe36bf7c9607ebe8fe269",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/rimeinn/rime-JDhe.git"
+    },
+    "lutai": {
+      "ref": "dev",
+      "sha": "e4d5119871e7ea677014bf749fe4174bd300b30b",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/Flauver/lutai.git"
+    },
+    "snow-pinyin": {
+      "ref": "main",
+      "sha": "ec256a5d0bcef3862f7badfd53707b6db0935e4d",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/rimeinn/rime-snow-pinyin.git"
+    },
+    "moran-trad": {
+      "ref": "trad",
+      "sha": "7dc5362cf89ac6f90e10bd2c91c1ab6c792f2fd7",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/rimeinn/rime-moran.git"
+    },
+    "zrlong": {
+      "ref": "main",
+      "sha": "cc728ae25e88d0076bfdc0898d2bdc1a836cb7c2",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/rimeinn/rime-zrlong.git"
+    },
+    "kagiroi": {
+      "ref": "main",
+      "sha": "2bf07dd681594dcc5f30cf218b80148f70f12e87",
+      "checked_at": "2026-12-14T22:10:54Z",
+      "url": "https://github.com/rimeinn/rime-kagiroi.git"
     }
   }
 }
